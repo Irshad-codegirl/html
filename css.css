@@ -1,0 +1,59 @@
+  
+  /* .navbar{
+    width: 100%;
+    height: 60px;
+    background-color:black ;
+  
+  }
+  #logo{
+    color: orange;
+  }
+ button{
+  background-color: orange;
+ }
+ a{
+  margin-right: 170px;
+  text-decoration: none;
+ } */
+ 
+ div{
+  width: 200px;
+  height: 100px;
+  display: inline-block;
+
+ }
+ .container{
+  height: 300px;
+  width: 700px;
+  border: 2px solid black;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  /* flex-wrap: wrap; */
+  align-items: flex-start;
+  /* align-content: flex-start; */
+ 
+  
+ } 
+  
+
+ #box1{
+  background-color: aqua;
+  flex-grow: 1;
+ }
+ #box2{
+  background-color:fuchsia;
+  height: 200px;
+  flex-grow:2;
+ }
+ #box3{
+  background-color: chartreuse;
+  height:75px ;
+ }
+ #box4{
+  background-color: red;
+ }
+ #box5{
+  background-color: green;
+
+ }

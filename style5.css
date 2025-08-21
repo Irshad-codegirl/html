@@ -1,0 +1,17 @@
+body{
+    background-color: aqua;
+}
+.div{
+    width: 60%;
+    height: 500px;
+    background-color: whitesmoke;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 80px;
+
+
+}
+table{
+    width: 100%;
+    text-align: start;
+}

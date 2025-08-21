@@ -1,0 +1,30 @@
+ *{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+    border: border-box;
+   }
+   nav{
+    height: 60px;
+    background-color: #0f1111;
+    color: white;
+    display: flex;
+   }
+   .nav-logo{
+    height: 50px;
+    width: 100px;
+   }
+   .logo{
+    background-image: url(./1715487998amazon-logo-transparent.png);
+    background-size: 75%;
+    background-repeat: no-repeat;
+    background-position: center;
+    height: 50px;
+    width: 100%;
+   }
+   .border{
+   border: solid transparent 2px;
+   }
+   .border:hover{
+    border: solid white 1.5px;
+    }
+    

@@ -1,0 +1,161 @@
+ .div{
+  height: 600px;
+  width: 100%;
+  background-image: url(https://images.pexels.com/photos/772803/pexels-photo-772803.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2);
+  background-position: center;
+  background-repeat: no-repeat;
+  background-size: cover;
+  backdrop-filter: 5px;
+}
+.d1{ 
+    height: 100px;
+    width: 100%;
+}
+.d2{ border: solid black 1px;
+    height: 250px;
+    width: 30%;
+   background-color: CCCFD9;
+   margin-left: auto;
+   margin-right: auto;
+   padding-top: 30px;
+   border-radius: 10px;
+  
+}
+
+  input{
+    height:40px;
+    width: 80%;
+    border-radius: 10px;
+    margin-left:40px;
+  }
+  .mt{
+    margin-top: 20px;
+  }
+  h1{
+    font-family: sans-serif;
+    padding-left: 20px;
+    margin-top: -10px;
+    padding-left: 50px;
+    text-shadow: 2px 2px red;
+
+
+  }
+  button{
+    background-color: blue;
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    cursor: pointer;
+    border-radius: 4px;
+    margin-left: 50px;
+    margin-top: 10px;
+  } 
+   
+    @keyframes complex-animation {
+     0% {
+       transform: rotate(0deg);
+       background-color: aqua;
+     }
+     50% {
+       transform: translateX(80px)rotate (90deg);
+       background-color: lightcoral;
+     } 
+     100% {
+       transform:rotate(360deg);
+       background-color: lightgreen;
+      
+     }
+   }
+   
+   
+   .animated-box { 
+     width: 60%;
+     height: 250px;
+     animation: complex-animation 4s infinite ease-in-out;
+   } 
+   
+
+/* @keyframes rotate {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+
+.rotate-box {
+  width: 100px;
+  height: 100px;
+  background-color: lightblue;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+} */
+
+@keyframes btn {
+  0% {
+    transform: translateX(0);
+    background-color: lightblue;
+  }
+  50% {
+    transform: translateX(80px) rotate(360deg);
+    background-color: chartreuse;
+  }
+  100% {
+    transform: translateY(0) rotate(360deg);
+    background-color:blue;
+  }
+}
+
+
+.btn-box {
+  padding: 10px 25px;
+  animation: btn 4s infinite ease-in-out;
+}
+
+
+
+
+
+
+
+
+     /* div{ border: solid black 1px;
+    width: 50%;
+    height: 150px;
+    font-variant: small-caps;
+    font: style variant weight size family;
+    text-align: justify;
+    letter-spacing: .15em;
+    text-decoration: underline;
+    word-spacing: 0.25em;
+    text-transform: uppercase;
+    text-transform: uppercase;
+    line-height: normal;
+    background-attachment: scroll;
+    background-color: fuchsia;
+    background: color image repeat attachment position;
+    border-width: 5px;
+    border-style: solid;
+    border-color: aqua; 
+    border: width style color;
+    display: block;
+    overflow: hidden;
+    visibility: visible;
+    opacity: 4;
+    box-align: start;
+    box-direction: normal;
+    box-flex-group: 2;
+    box-orient: inline;
+    box-pack: justify;
+    box-sizing: margin-box;
+    max-width: 800px;
+    min-width: 500px;
+    max-height: 100px;
+    min-height: 80px;
+    border-collapse: separate;
+    border-spacing: 2px;
+  } */
